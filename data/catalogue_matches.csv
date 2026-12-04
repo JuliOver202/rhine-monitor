@@ -264,6 +264,7 @@ lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Gemiddelde Massaconcentratie 1-
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Massaconcentratie 1-tert-butoxy-2-ethoxyethaan in Oppervlaktewater in ug/l,NVT,NVT,1tC4ox2C2oxC,,NVT,ug/l
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,"Massaconcentratie 2,2,4-trimethyl-1,3-pentaandiol in Oppervlaktewater in ug/l",NVT,NVT,224TC1y13C5a,,NVT,ug/l
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,"Massaconcentratie 2,2,5,5,-tetramethyl-tetrahydrofuran in Oppervlaktewater in ug/l",NVT,NVT,2255T4C4yT4H,,NVT,ug/l
+lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,"Massaconcentratie 2,3,3,3-tetrafluorpropaanzuur in Oppervlaktewater in ug/l",NVT,NVT,2333TFPA,,NVT,ug/l
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,"Massaconcentratie 2,3,4,5-tetrachloorfenol in Oppervlaktewater in ug/l",NVT,NVT,2345T4ClFol,,NVT,ug/l
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,"Massaconcentratie 2,3,4,6-tetrachloorfenol in Oppervlaktewater in ug/l",NVT,NVT,2346T4ClFol,,NVT,ug/l
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,"Massaconcentratie 2,3,4-trichloorfenol in Oppervlaktewater in ug/l",NVT,NVT,234TClFol,,NVT,ug/l
@@ -327,6 +328,7 @@ lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Gemiddelde Massaconcentratie 2-
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Massaconcentratie 2-chloortolueen in Oppervlaktewater in ug/l,NVT,NVT,2ClTol,,NVT,ug/l
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Massaconcentratie 2-hydroxyatrazine in Oppervlaktewater in ug/l,NVT,NVT,2HOxatzne,,NVT,ug/l
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Massaconcentratie 2-hydroxyibuprofen in Oppervlaktewater in ug/l,NVT,NVT,2HOxibpfn,,NVT,ug/l
+lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Massaconcentratie 2-naftaleensulfonzuur in Oppervlaktewater in ug/l,NVT,NVT,2Nafsfzr,,NVT,ug/l
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Gemiddelde Massaconcentratie 2-nitrotolueen in Oppervlaktewater in ug/l,GEM,NVT,2NO2Tol,,NVT,ug/l
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Massaconcentratie 6:2 fluortelomeersulfonzuur in Oppervlaktewater in ug/l,NVT,NVT,2PFC6yC2a1sf,,NVT,ug/l
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Gemiddelde Massaconcentratie 2-trifluoromethylbenzamide in Oppervlaktewater in ug/l,GEM,NVT,2TFC1yBenAd,,NVT,ug/l
@@ -778,6 +780,7 @@ lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Massaconcentratie perfluoroctaa
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Massaconcentratie perfluoroctaansulfonzuur in Oppervlaktewater in ug/l,NVT,NVT,PFOS,,NVT,ug/l
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Massaconcentratie perfluoroctaansulfonamide in Oppervlaktewater in ug/l,NVT,NVT,PFOSA,,NVT,ug/l
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Massaconcentratie perfluorpentaanzuur in Oppervlaktewater in ug/l,NVT,NVT,PFPA,,NVT,ug/l
+lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Massaconcentratie perfluorpropaanzuur in Oppervlaktewater in ug/l,NVT,NVT,PFPrA,,NVT,ug/l
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Massaconcentratie perfluortridecaanzuur in Oppervlaktewater in ug/l,NVT,NVT,PFTDA,,NVT,ug/l
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Massaconcentratie perfluortetradecaanzuur in Oppervlaktewater in ug/l,NVT,NVT,PFTeDA,,NVT,ug/l
 lobith.ponton,"Lobith, ponton",meting,CONCTTE,OW,Massaconcentratie perfluorundecaanzuur in Oppervlaktewater in ug/l,NVT,NVT,PFUdA,,NVT,ug/l
@@ -1601,9 +1604,6 @@ lobith.ponton,"Lobith, ponton",meting,NGWTTL,ZS,Nat gewicht totaal in Zwevende s
 lobith.ponton,"Lobith, ponton",meting,NVT,LT,Bewolkingsgraad in Lucht,NVT,BEWKGD,NVT,,NVT,DIMSLS
 lobith.ponton,"Lobith, ponton",meting,NVT,LT,Neerslagvorm in Lucht,NVT,NEERSVM,NVT,,NVT,DIMSLS
 lobith.ponton,"Lobith, ponton",meting,NVT,OW,Kleur intensiteit in Oppervlaktewater uitgedrukt volgens PtCo-schaal,NVT,KLEURITSTT,NVT,,PtCo,DIMSLS
-lobith.ponton,"Lobith, ponton",meting,NVT,OW,"2,3,3,3-tetrafluorpropaanzuur in Oppervlaktewater in ug/l",NVT,NVT,2333TFPA,,NVT,ug/l
-lobith.ponton,"Lobith, ponton",meting,NVT,OW,2-naftaleensulfonzuur in Oppervlaktewater in ug/l,NVT,NVT,2Nafsfzr,,NVT,ug/l
-lobith.ponton,"Lobith, ponton",meting,NVT,OW,perfluorpropaanzuur in Oppervlaktewater in ug/l,NVT,NVT,PFPrA,,NVT,ug/l
 lobith.ponton,"Lobith, ponton",meting,PMV,OW,Kaliumpermanganaat verbruik in Oppervlaktewater in mg/l,NVT,NVT,NVT,,NVT,mg/l
 lobith.ponton,"Lobith, ponton",meting,REUK,OW,Reuk in Oppervlaktewater,NVT,NVT,NVT,,NVT,DIMSLS
 lobith.ponton,"Lobith, ponton",meting,SALNTT,OW,Saliniteit in Oppervlaktewater,NVT,NVT,NVT,,NVT,DIMSLS
